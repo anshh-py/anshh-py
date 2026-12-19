@@ -226,14 +226,6 @@ I focus on building complete applications around AI systems, not just isolated n
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=anshh-py&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=00D9FF&icon_color=7B2FBE&text_color=ffffff&ring_color=00D9FF" />
-  &nbsp;
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshh-py&layout=compact&hide_border=true&langs_count=8&bg_color=0d1117&title_color=00D9FF&text_color=ffffff" />
-</div>
-
-<br/>
-
-<div align="center">
   <img src="https://streak-stats.demolab.com?user=anshh-py&hide_border=true&background=0d1117&stroke=00D9FF&ring=7B2FBE&fire=00D9FF&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00D9FF&sideLabels=7B2FBE&dates=888888" />
 </div>
 
